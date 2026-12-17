@@ -154,7 +154,7 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open the local URL shown in the terminal (usually http://localhost:8501). Ratings and preferences are human-entered; weighted score is a decision aid, not an automatic truth or safety verdict. The app can be hosted publicly on Streamlit Community Cloud after the repository owner completes the one-time deployment authorization.
+Open the local URL shown in the terminal (usually http://localhost:8501). Ratings and preferences are human-entered; weighted score is a decision aid, not an automatic truth or safety verdict. A public browser demo is now available below; the local setup instructions remain available for running the application on your own machine.
 
 
 ## Public browser deployment (Streamlit Community Cloud)
@@ -169,3 +169,10 @@ Open the local URL shown in the terminal (usually http://localhost:8501). Rating
 - Dependencies: `requirements.txt`
 
 Select **Deploy** using the button above, sign in to Streamlit Community Cloud, authorize GitHub access if requested, and wait for the app health check to complete. Streamlit will assign the public app URL. Add that verified URL to this README's demo link once deployment succeeds. The button starts deployment; it is not itself a live demo URL.
+
+
+## Live public demo
+
+**[Open AI Response Evaluation and Quality Assessment System](https://trinitysege-ai-response-evaluation-quality-assessmen-app-kfkloh.streamlit.app/)**
+
+This interactive application is hosted on Streamlit Community Cloud. The source code, setup instructions, sample data and tests are available in this repository.
