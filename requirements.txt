@@ -1,1 +1,2 @@
 # No third-party dependencies. The application uses the Python standard library.
+streamlit>=1.35
