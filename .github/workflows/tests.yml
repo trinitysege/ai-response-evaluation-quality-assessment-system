@@ -1,0 +1,22 @@
+name: Python tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Prepare a review worksheet
+        run: python -m response_eval prepare --input data/input/sample_responses.csv --output data/output/ci_review_template.csv --reviewer-id ci
+      - name: Analyse sample reviews
+        run: python -m response_eval analyze --input data/input/completed_reviews_sample.csv --output-dir data/output
