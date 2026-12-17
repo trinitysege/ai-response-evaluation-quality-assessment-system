@@ -144,3 +144,14 @@ See `docs/evaluation_rubric.md`, `docs/reviewer_guidelines.md` and `docs/project
 ## License
 
 MIT License. Replace `Your Name` in `LICENSE` and `pyproject.toml` with your preferred author name if desired.
+
+## Interactive browser demo
+
+Run the Streamlit AI Response Review Lab to compare sample answers, inspect prompt and reference, rate rubric criteria, see weighted scores and A/B/TIE outcome, write reviewer evidence and export evaluation CSV.
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+Open the local URL shown in the terminal (usually http://localhost:8501). Ratings and preferences are human-entered; weighted score is a decision aid, not an automatic truth or safety verdict. This is a local demo, not a hosted service.
