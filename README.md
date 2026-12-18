@@ -1,5 +1,8 @@
 # AI Response Evaluation and Quality Assessment System
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 A Python portfolio project that supports structured, human-in-the-loop evaluation of AI-generated responses. It prepares review worksheets, validates ratings against a configurable rubric, calculates weighted scores, compares reviewer preferences with score-based outcomes, and generates quality assessment reports.
 
 > **Important:** This is an evaluation workflow and reporting tool, not an AI judge or automatic fact-checker. Humans score accuracy and safety using the prompt, reference answer and evidence. The software validates and aggregates those human assessments.
